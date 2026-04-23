@@ -1,0 +1,3 @@
+[submodule "mispronunciation-detection-diagnosis-wav2vec2-and-llm"]
+	path = mispronunciation-detection-diagnosis-wav2vec2-and-llm
+	url = https://github.com/crazycloud/mispronunciation-detection-diagnosis-wav2vec2-and-llm.git

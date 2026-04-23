@@ -5,6 +5,7 @@ import rich_click as click
 from click import Command, Context
 
 from montreal_forced_aligner.command_line.adapt import adapt_model_cli
+from montreal_forced_aligner.command_line.analyze_audio import analyze_audio_cli
 from montreal_forced_aligner.command_line.align import align_corpus_cli
 from montreal_forced_aligner.command_line.align_one import align_one_cli
 from montreal_forced_aligner.command_line.anchor import anchor_cli
@@ -79,6 +80,7 @@ def version_cli():
 
 _commands = [
     adapt_model_cli,
+    analyze_audio_cli,
     align_corpus_cli,
     align_one_cli,
     anchor_cli,
